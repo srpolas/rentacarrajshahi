@@ -1,0 +1,21 @@
+# ============================================================================
+# Rent A Car Rajshahi - Cloudflare Tunnel (cloudflared) Configuration
+# Path: /etc/cloudflared/config.yml or ~/.cloudflared/config.yml
+# ============================================================================
+
+# The UUID of your created tunnel (replace with actual ID after running tunnel create)
+tunnel: YOUR_TUNNEL_UUID
+credentials-file: /root/.cloudflared/YOUR_TUNNEL_UUID.json
+
+ingress:
+  # Route root domain traffic to local Nginx server on port 80 (HTTP)
+  # Cloudflare Edge terminates SSL/TLS, so local traffic can run over HTTP inside loopback
+  - hostname: rentacarrajshahi.com
+    service: http://localhost:90
+
+  # Route www domain to local Kestrel
+  - hostname: www.rentacarrajshahi.com
+    service: http://localhost:90
+
+  # Catch-all rule: returns a 404 HTTP status for any unmapped incoming headers
+  - service: http_status:404

@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{97147404-894C-4F5B-9B66-5E56B6A3A7C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RentACarRajshahi.Domain", "src\RentACarRajshahi.Domain\RentACarRajshahi.Domain.csproj", "{D8A7D006-BCC1-4DD7-AE30-E139980D7E42}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RentACarRajshahi.Application", "src\RentACarRajshahi.Application\RentACarRajshahi.Application.csproj", "{B0579F8F-8896-416C-A4B6-F36CDFB9EA4D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RentACarRajshahi.Infrastructure", "src\RentACarRajshahi.Infrastructure\RentACarRajshahi.Infrastructure.csproj", "{FE728141-EF8A-4244-8F00-C21FE514C031}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RentACarRajshahi.WebApi", "src\RentACarRajshahi.WebApi\RentACarRajshahi.WebApi.csproj", "{92320A65-4C31-4295-A820-AEFDA0C30E41}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D8A7D006-BCC1-4DD7-AE30-E139980D7E42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8A7D006-BCC1-4DD7-AE30-E139980D7E42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8A7D006-BCC1-4DD7-AE30-E139980D7E42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8A7D006-BCC1-4DD7-AE30-E139980D7E42}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B0579F8F-8896-416C-A4B6-F36CDFB9EA4D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0579F8F-8896-416C-A4B6-F36CDFB9EA4D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0579F8F-8896-416C-A4B6-F36CDFB9EA4D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0579F8F-8896-416C-A4B6-F36CDFB9EA4D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE728141-EF8A-4244-8F00-C21FE514C031}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE728141-EF8A-4244-8F00-C21FE514C031}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE728141-EF8A-4244-8F00-C21FE514C031}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE728141-EF8A-4244-8F00-C21FE514C031}.Release|Any CPU.Build.0 = Release|Any CPU
+		{92320A65-4C31-4295-A820-AEFDA0C30E41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92320A65-4C31-4295-A820-AEFDA0C30E41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92320A65-4C31-4295-A820-AEFDA0C30E41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92320A65-4C31-4295-A820-AEFDA0C30E41}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D8A7D006-BCC1-4DD7-AE30-E139980D7E42} = {97147404-894C-4F5B-9B66-5E56B6A3A7C4}
+		{B0579F8F-8896-416C-A4B6-F36CDFB9EA4D} = {97147404-894C-4F5B-9B66-5E56B6A3A7C4}
+		{FE728141-EF8A-4244-8F00-C21FE514C031} = {97147404-894C-4F5B-9B66-5E56B6A3A7C4}
+		{92320A65-4C31-4295-A820-AEFDA0C30E41} = {97147404-894C-4F5B-9B66-5E56B6A3A7C4}
+	EndGlobalSection
+EndGlobal
